@@ -1,0 +1,12 @@
+.vs/
+out/
+build/
+*.user
+*.sln
+*.vcxproj
+*.filters
+
+drawing_*.jpg
+
+*.obj
+*.exe
